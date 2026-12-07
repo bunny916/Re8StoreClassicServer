@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Submit your app - ExplorerReStore</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: #f3f8f3;
+            color: #1a1a1a;
+            min-height: 100vh;
+        }
+        .header {
+            background: #008a00;
+            color: #ffffff;
+            padding: 20px 32px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        }
+        .header h1 {
+            font-family: "Segoe UI Light", "Segoe UI", sans-serif;
+            font-size: 32px;
+            font-weight: 300;
+        }
+        .header p {
+            font-size: 14px;
+            opacity: 0.92;
+            margin-top: 4px;
+        }
+        .card {
+            max-width: 680px;
+            margin: 32px auto;
+            background: #ffffff;
+            border: 1px solid #cfe6cf;
+            padding: 28px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+        }
+        .card h2 {
+            font-family: "Segoe UI Light", "Segoe UI", sans-serif;
+            font-size: 26px;
+            color: #008a00;
+            margin-bottom: 18px;
+        }
+        .field { margin-bottom: 14px; }
+        .field label {
+            display: block;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+        .field input, .field select, .field textarea {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid #b8d4b8;
+            font-family: "Segoe UI", sans-serif;
+            font-size: 14px;
+        }
+        .field textarea { min-height: 84px; resize: vertical; }
+        .drop-zone {
+            border: 2px dashed #008a00;
+            background: #f4fbf4;
+            padding: 26px 18px;
+            text-align: center;
+            cursor: pointer;
+            transition: background 0.15s ease;
+        }
+        .drop-zone.dragover {
+            background: #dff5df;
+        }
+        .drop-zone strong {
+            display: block;
+            font-size: 15px;
+            color: #008a00;
+            margin-bottom: 4px;
+        }
+        .drop-zone span {
+            font-size: 12px;
+            color: #555555;
+        }
+        .file-info {
+            margin-top: 10px;
+            font-size: 13px;
+            font-weight: 600;
+            color: #006e00;
+        }
+        .btn-submit {
+            background: #008a00;
+            color: #ffffff;
+            border: none;
+            padding: 12px 26px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            margin-top: 8px;
+        }
+        .btn-submit:hover { background: #006e00; }
+        #msg { margin-top: 12px; font-size: 13px; font-weight: 600; color: #d13438; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>ExplorerReStore &mdash; Submit your app</h1>
+        <p>Drag &amp; drop your Windows 8.1 .appx / .appxbundle file to submit to ExplorerReStore</p>
+    </div>
+
+    <div class="card">
+        <h2>Submit your app</h2>
+        <div class="field">
+            <label>App / Store Name *</label>
+            <input type="text" id="appName" placeholder="e.g. ExplorerReStore, My Store, Geometry Dash" />
+        </div>
+        <div class="field">
+            <label>Developer / Publisher *</label>
+            <input type="text" id="appDev" placeholder="e.g. Ibrahim" />
+        </div>
+        <div class="field">
+            <label>Category</label>
+            <select id="appCat">
+                <option value="Store / Project">Store / Project</option>
+                <option value="Games">Games</option>
+                <option value="Productivity">Productivity</option>
+                <option value="Tools & Utilities">Tools &amp; Utilities</option>
+                <option value="Entertainment">Entertainment</option>
+                <option value="Music & Video">Music &amp; Video</option>
+                <option value="Social">Social</option>
+                <option value="News & Weather">News &amp; Weather</option>
+                <option value="Education">Education</option>
+                <option value="Other">Other</option>
+            </select>
+        </div>
+        <div class="field">
+            <label>App Package File (.appx / .appxbundle) *</label>
+            <div class="drop-zone" id="dropZone">
+                <strong>Drag &amp; drop your .appx or .appxbundle file here</strong>
+                <span>or click to choose a file from your PC</span>
+                <input type="file" id="appFile" accept=".appx,.appxbundle,.cer" style="display:none;" />
+                <div class="file-info" id="fileInfo"></div>
+            </div>
+        </div>
+        <div class="field">
+            <label>Icon Image URL (optional)</label>
+            <input type="url" id="appImg" placeholder="https://... (optional)" />
+        </div>
+        <div class="field">
+            <label>Description</label>
+            <textarea id="appDesc" placeholder="What does your app or store project do?"></textarea>
+        </div>
+        <button type="button" class="btn-submit" id="submitBtn">Submit App to GitHub</button>
+        <div id="msg"></div>
+    </div>
+
+    <script>
+        (function () {
+            var GITHUB_REPO = "bunny916/Re8StoreClassicServer";
+            var selectedFile = null;
+            var dropZone = document.getElementById("dropZone");
+            var fileInput = document.getElementById("appFile");
+            var fileInfo = document.getElementById("fileInfo");
+
+            function setFile(f) {
+                if (!f) return;
+                selectedFile = f;
+                var mb = (f.size / (1024 * 1024)).toFixed(2);
+                fileInfo.textContent = "Selected: " + f.name + " (" + mb + " MB)";
+            }
+
+            dropZone.onclick = function () { fileInput.click(); };
+            fileInput.onchange = function () {
+                if (fileInput.files && fileInput.files[0]) setFile(fileInput.files[0]);
+            };
+            dropZone.ondragover = function (e) {
+                e.preventDefault();
+                dropZone.className = "drop-zone dragover";
+            };
+            dropZone.ondragleave = function () {
+                dropZone.className = "drop-zone";
+            };
+            dropZone.ondrop = function (e) {
+                e.preventDefault();
+                dropZone.className = "drop-zone";
+                if (e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0]) {
+                    setFile(e.dataTransfer.files[0]);
+                }
+            };
+
+            document.getElementById("submitBtn").onclick = function () {
+                var name = document.getElementById("appName").value.trim();
+                var dev = document.getElementById("appDev").value.trim();
+                var cat = document.getElementById("appCat").value;
+                var img = document.getElementById("appImg").value.trim();
+                var desc = document.getElementById("appDesc").value.trim();
+                var msg = document.getElementById("msg");
+
+                if (!name || !dev || !selectedFile) {
+                    msg.textContent = "Please enter App Name, Developer, and drag & drop your .appx / .appxbundle file.";
+                    return;
+                }
+                msg.textContent = "";
+
+                var entry = {
+                    name: name,
+                    developer: dev,
+                    category: cat,
+                    fileName: selectedFile.name,
+                    img: img || "images/logo.png",
+                    description: desc || "Submitted via ExplorerReStore App Uploader",
+                    price: "Free",
+                    rating: 5.0
+                };
+
+                var title = encodeURIComponent("[App Submission] " + name);
+                var body = encodeURIComponent(
+                    "### New App Submission for ExplorerReStore\n\n" +
+                    "- **App / Store Name:** " + name + "\n" +
+                    "- **Developer:** " + dev + "\n" +
+                    "- **Category:** " + cat + "\n" +
+                    "- **Package File:** `" + selectedFile.name + "` (drag & drop the file below to attach)\n\n" +
+                    "```json\n" + JSON.stringify(entry, null, 2) + "\n```"
+                );
+                window.open("https://github.com/" + GITHUB_REPO + "/issues/new?title=" + title + "&body=" + body, "_blank");
+            };
+        })();
+    </script>
+</body>
+</html>
