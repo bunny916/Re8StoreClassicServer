@@ -514,6 +514,15 @@
                                                                                                                                                 "finance"
                                                                                                                                             ]
                                                                                                                                },
+                                                                                                                   
+                                                                                                                                   "title":  "ExplorerReStore picks",
+                                                                                                                                   "apps":  [
+                                                                                                                                                "cutTheRope",
+                                                                                                                                                "news",
+                                                                                                                                                "weather",
+                                                                                                                                                "mytube"
+                                                                                                                                            ]
+                                                                                                                               },
                                                                                                                                {
                                                                                                                                    "spacer":  true
                                                                                                                                }
