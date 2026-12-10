@@ -18,6 +18,11 @@
               "displayname": "Stranger Things",
               "productType": "",
               "downloadUri": "https://bunny916.github.io/Re8StoreClassicServer/themes/Stranger%20Things.RwStoreOfficialTheme"
+            },
+            {
+              "displayname": "ReWindowsStore",
+              "productType": "",
+              "downloadUri": "https://bunny916.github.io/Re8StoreClassicServer/themes/ReWinStore.RwStoreOfficialTheme"
             }
           ]
         }
