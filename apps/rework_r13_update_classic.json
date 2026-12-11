@@ -1,0 +1,28 @@
+{
+    "mainStars":  "5",
+    "downloadUri":  "https://bunny916.github.io/Re8StoreClassicServer/appxs/Rework.ReworkStoreRelease13UpdateClassic_Patched.appx",
+    "pageimg3":  "https://bunny916.github.io/Re8StoreClassicServer/assets/icons/rework_r13_update_classic.png",
+    "description":  "Rework Store Release 13 Update Classic (Patched \u0026 Signed) — Store Project by Yorick.",
+    "ratingsCount":  "1",
+    "app_identity":  {
+                         "publisher":  "Yorick \u0026 Ibrahim",
+                         "description":  "Rework Store Release 13 Update Classic (Patched \u0026 Signed) — Store Project by Yorick.",
+                         "displayname":  "Rework Store Release 13 Classic"
+                     },
+    "copyright":  "© 2026 Rework \u0026 Yorick",
+    "ratingNumber":  "5.0",
+    "deployment":  {
+                       "filesize":  "1.90 MB",
+                       "imgUrl":  "https://bunny916.github.io/Re8StoreClassicServer/assets/icons/rework_r13_update_classic.png",
+                       "downloadUri":  "https://bunny916.github.io/Re8StoreClassicServer/appxs/Rework.ReworkStoreRelease13UpdateClassic_Patched.appx"
+                   },
+    "imgUrl":  "https://bunny916.github.io/Re8StoreClassicServer/assets/icons/rework_r13_update_classic.png",
+    "ageRating":  "Everyone",
+    "displayname":  "Rework Store Release 13 Classic",
+    "size":  "1.90 MB",
+    "pageimg2":  "https://bunny916.github.io/Re8StoreClassicServer/assets/icons/rework_r13_update_classic.png",
+    "productType":  "app",
+    "category":  "Store Project",
+    "publisher":  "Yorick \u0026 Ibrahim",
+    "pageimg1":  "https://bunny916.github.io/Re8StoreClassicServer/assets/icons/rework_r13_update_classic.png"
+}
