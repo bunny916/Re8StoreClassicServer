@@ -2,7 +2,7 @@
     "size":  "4.87 MB",
     "ratingNumber":  "5.0",
     "category":  "Store Revival",
-    "imgUrl":  "https://bunny916.github.io/Re8StoreClassicServer/assets/icons/Project_WS_Rework.png",
+    "imgUrl":  "https://bunny916.github.io/Re8StoreClassicServer/assets/icons/ers_main.png",
     "productType":  "app",
     "ratingsCount":  "100",
     "app_identity":  {
@@ -15,12 +15,12 @@
     "description":  "ExplorerReStore 5.0.8.0 by Ibrahim (9,400+ apps).",
     "copyright":  "© 2026 Ibrahim",
     "ageRating":  "Everyone",
-    "pageimg1":  "https://bunny916.github.io/Re8StoreClassicServer/assets/icons/Project_WS_Rework.png",
+    "pageimg1":  "https://bunny916.github.io/Re8StoreClassicServer/assets/icons/ers_main.png",
     "publisher":  "Ibrahim",
     "mainStars":  "5",
     "deployment":  {
                        "filesize":  "4.87 MB",
-                       "imgUrl":  "https://bunny916.github.io/Re8StoreClassicServer/assets/icons/Project_WS_Rework.png",
+                       "imgUrl":  "https://bunny916.github.io/Re8StoreClassicServer/assets/icons/ers_main.png",
                        "downloadUri":  "https://bunny916.github.io/Re8StoreClassicServer/appxs/ExplorerReStore_5.0.8.0.appx"
                    }
 }
