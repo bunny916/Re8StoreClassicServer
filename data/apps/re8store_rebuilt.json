@@ -1,0 +1,26 @@
+{
+    "size":  "0.02 MB",
+    "ratingNumber":  "5.0",
+    "category":  "Store Revival",
+    "imgUrl":  "https://bunny916.github.io/Re8StoreClassicServer/assets/icons/Project_WS_Rework.png",
+    "productType":  "app",
+    "ratingsCount":  "100",
+    "app_identity":  {
+                         "publisher":  "Ibrahim",
+                         "description":  "Re8Store Rebuilt by Ibrahim.",
+                         "displayname":  "Re8Store"
+                     },
+    "displayname":  "Re8Store",
+    "downloadUri":  "https://bunny916.github.io/Re8StoreClassicServer/appxs/Re8Store_Rebuilt_Signed.appx",
+    "description":  "Re8Store Rebuilt by Ibrahim.",
+    "copyright":  "© 2026 Ibrahim",
+    "ageRating":  "Everyone",
+    "pageimg1":  "https://bunny916.github.io/Re8StoreClassicServer/assets/icons/Project_WS_Rework.png",
+    "publisher":  "Ibrahim",
+    "mainStars":  "5",
+    "deployment":  {
+                       "filesize":  "0.02 MB",
+                       "imgUrl":  "https://bunny916.github.io/Re8StoreClassicServer/assets/icons/Project_WS_Rework.png",
+                       "downloadUri":  "https://bunny916.github.io/Re8StoreClassicServer/appxs/Re8Store_Rebuilt_Signed.appx"
+                   }
+}

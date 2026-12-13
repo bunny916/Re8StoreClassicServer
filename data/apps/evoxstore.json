@@ -1,0 +1,26 @@
+{
+    "size":  "48.81 MB",
+    "ratingNumber":  "5.0",
+    "category":  "Store Revival",
+    "imgUrl":  "https://bunny916.github.io/Re8StoreClassicServer/assets/icons/Project_WS_Rework.png",
+    "productType":  "app",
+    "ratingsCount":  "100",
+    "app_identity":  {
+                         "publisher":  "Ibrahim",
+                         "description":  "EvoxStore 2.0.2.0 by Ibrahim.",
+                         "displayname":  "EvoxStore"
+                     },
+    "displayname":  "EvoxStore",
+    "downloadUri":  "https://bunny916.github.io/Re8StoreClassicServer/appxs/EvoxStore_2.0.2.0_Signed.appx",
+    "description":  "EvoxStore 2.0.2.0 by Ibrahim.",
+    "copyright":  "© 2026 Ibrahim",
+    "ageRating":  "Everyone",
+    "pageimg1":  "https://bunny916.github.io/Re8StoreClassicServer/assets/icons/Project_WS_Rework.png",
+    "publisher":  "Ibrahim",
+    "mainStars":  "5",
+    "deployment":  {
+                       "filesize":  "48.81 MB",
+                       "imgUrl":  "https://bunny916.github.io/Re8StoreClassicServer/assets/icons/Project_WS_Rework.png",
+                       "downloadUri":  "https://bunny916.github.io/Re8StoreClassicServer/appxs/EvoxStore_2.0.2.0_Signed.appx"
+                   }
+}

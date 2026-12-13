@@ -1,0 +1,26 @@
+{
+    "size":  "4.53 MB",
+    "ratingNumber":  "5.0",
+    "category":  "Store Revival",
+    "imgUrl":  "https://bunny916.github.io/Re8StoreClassicServer/assets/icons/Project_WS_Rework.png",
+    "productType":  "app",
+    "ratingsCount":  "100",
+    "app_identity":  {
+                         "publisher":  "Ibrahim",
+                         "description":  "Rework Store Christmas Edition patched by Ibrahim.",
+                         "displayname":  "Rework Store Christmas Edition"
+                     },
+    "displayname":  "Rework Store Christmas Edition",
+    "downloadUri":  "https://bunny916.github.io/Re8StoreClassicServer/appxs/ReworkStoreChristmasEdition_Signed.appx",
+    "description":  "Rework Store Christmas Edition patched by Ibrahim.",
+    "copyright":  "© 2026 Ibrahim",
+    "ageRating":  "Everyone",
+    "pageimg1":  "https://bunny916.github.io/Re8StoreClassicServer/assets/icons/Project_WS_Rework.png",
+    "publisher":  "Ibrahim",
+    "mainStars":  "5",
+    "deployment":  {
+                       "filesize":  "4.53 MB",
+                       "imgUrl":  "https://bunny916.github.io/Re8StoreClassicServer/assets/icons/Project_WS_Rework.png",
+                       "downloadUri":  "https://bunny916.github.io/Re8StoreClassicServer/appxs/ReworkStoreChristmasEdition_Signed.appx"
+                   }
+}

@@ -1,0 +1,26 @@
+{
+    "size":  "3.9 MB",
+    "ratingNumber":  "5.0",
+    "category":  "Store Revival",
+    "imgUrl":  "https://bunny916.github.io/Re8StoreClassicServer/assets/icons/Project_WS_Rework.png",
+    "productType":  "app",
+    "ratingsCount":  "100",
+    "app_identity":  {
+                         "publisher":  "Ibrahim",
+                         "description":  "ExplorerReStore Christmas Edition by Ibrahim.",
+                         "displayname":  "ExplorerReStore Christmas Edition"
+                     },
+    "displayname":  "ExplorerReStore Christmas Edition",
+    "downloadUri":  "https://bunny916.github.io/Re8StoreClassicServer/appxs/ExplorerReStoreChristmasEdition_Signed.appx",
+    "description":  "ExplorerReStore Christmas Edition by Ibrahim.",
+    "copyright":  "© 2026 Ibrahim",
+    "ageRating":  "Everyone",
+    "pageimg1":  "https://bunny916.github.io/Re8StoreClassicServer/assets/icons/Project_WS_Rework.png",
+    "publisher":  "Ibrahim",
+    "mainStars":  "5",
+    "deployment":  {
+                       "filesize":  "3.9 MB",
+                       "imgUrl":  "https://bunny916.github.io/Re8StoreClassicServer/assets/icons/Project_WS_Rework.png",
+                       "downloadUri":  "https://bunny916.github.io/Re8StoreClassicServer/appxs/ExplorerReStoreChristmasEdition_Signed.appx"
+                   }
+}
