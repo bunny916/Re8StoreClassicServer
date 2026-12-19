@@ -3501,20 +3501,12 @@
                                                                                                     "title":  "My Stores",
                                                                                                     "payload":  [
                                                                                                                     {
-                                                                                                                        "uid":  "RW_ERS_MAIN",
-                                                                                                                        "label":  "ers_main"
-                                                                                                                    },
-                                                                                                                    {
                                                                                                                         "uid":  "RW_ERS_RED",
                                                                                                                         "label":  "ers_red"
                                                                                                                     },
                                                                                                                     {
                                                                                                                         "uid":  "RW_ERS_XMAS",
                                                                                                                         "label":  "ers_xmas"
-                                                                                                                    },
-                                                                                                                    {
-                                                                                                                        "uid":  "RW_CUBESTORE",
-                                                                                                                        "label":  "cubestore"
                                                                                                                     },
                                                                                                                     {
                                                                                                                         "uid":  "RW_EVOXSTORE",
@@ -3527,10 +3519,6 @@
                                                                                                                     {
                                                                                                                         "uid":  "RW_EXPLORER8STORE",
                                                                                                                         "label":  "explorer8store"
-                                                                                                                    },
-                                                                                                                    {
-                                                                                                                        "uid":  "RW_RE8STORE_REBUILT",
-                                                                                                                        "label":  "re8store_rebuilt"
                                                                                                                     },
                                                                                                                     {
                                                                                                                         "uid":  "RW_RW_XMAS",

@@ -1077,21 +1077,6 @@
         "file_path":  "https://github.com/andreatennis2024-hue/octostore-new-apps-2/releases/download/packages/28806AppoloSoft.SimpsonsPaint_1.1.0.0_neutral__q3jgjnsv20nm6_1785018352.appx"
     },
     {
-        "Id":  "cubestore",
-        "Name":  "CubeStore",
-        "Publisher":  "Ibrahim / Community",
-        "Version":  "1.0.0.0",
-        "DownloadUrl":  "https://bunny916.github.io/Re8StoreClassicServer/appxs/CubeStore.appx",
-        "IconUrl":  "https://bunny916.github.io/Re8StoreClassicServer/assets/icons/reworkstore_r13u1.png",
-        "Description":  "Windows 8.1 Store / AppX package (CubeStore.appx) archived on ExplorerReStore.",
-        "Featured":  false,
-        "Type":  "App",
-        "Category":  "Tools",
-        "Screenshot1":  "https://bunny916.github.io/Re8StoreClassicServer/assets/icons/reworkstore_r13u1.png",
-        "Screenshot2":  "https://bunny916.github.io/Re8StoreClassicServer/assets/icons/reworkstore_r13u1.png",
-        "Screenshot3":  "https://bunny916.github.io/Re8StoreClassicServer/assets/icons/reworkstore_r13u1.png"
-    },
-    {
         "Id":  "cubestore-1-0-1-0-signed",
         "Name":  "CubeStore 1.0.1.0 Signed",
         "Publisher":  "Ibrahim / Community",
