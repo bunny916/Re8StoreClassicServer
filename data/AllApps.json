@@ -3498,13 +3498,16 @@
                                                                                                                         ]
                                                                                                         },
                                                                                   "my_stores":  {
-                                                                                                    "title":  "My Stores",
+                                                                                                    "title":  "My Store + Other Store",
                                                                                                     "payload":  [
                                                                                                                     {
                                                                                                                         "uid":  "RW_ERS_RED",
                                                                                                                         "label":  "ers_red"
                                                                                                                     },
 {"uid": "RW_ERS_BLUE", "label": "ers_blue"},
+{"uid": "RW_CUBESTORE", "label": "cubestore"},
+{"uid": "RW_NEONSTORE", "label": "neonstore"},
+{"uid": "RW_REWINDOWSSTORE", "label": "rewindowsstore"},
                                                                                                                     {
                                                                                                                         "uid":  "RW_ERS_XMAS",
                                                                                                                         "label":  "ers_xmas"

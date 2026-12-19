@@ -1,20 +1,26 @@
 {
-    "displayname": "ReWindowsStore", 
-    "productType": "app", 
-    "category": "Productivity", 
-    "publisher": "OpenGlebsur", 
-    "copyright": "© 2026 OpenGlebsur. All rights reserved.", 
-    "description": "Shoping mall with apps from 8Store and Rework and others stores.", 
-    "mainStars": "2", 
-    "ratingNumber": "2.8", 
-    "ratingsCount": "207", 
-    "size": "302 KB", 
-    "ageRating": "Everyone", 
-    "imgUrl": "https://bunny916.github.io/Re8StoreClassicServer/images/ReWindowsStore.png", 
-    "pageimg1": "https://bunny916.github.io/Re8StoreClassicServer/images/ReWindowsStoreimg1.png", 
-    "pageimg2": "https://bunny916.github.io/Re8StoreClassicServer/images/ReWindowsStoreimg2.png", 
-    "pageimg3": "https://bunny916.github.io/Re8StoreClassicServer/images/ReWindowsStoreimg3.png", 
-    "downloadUri": "https://bunny916.github.io/Re8StoreClassicServer/appxs/WinStore_1.0.1.3_AnyCPU.appx" 
+    "size": "2.0 MB",
+    "ratingNumber": "5.0",
+    "category": "Store Revival",
+    "imgUrl": "https://bunny916.github.io/Re8StoreClassicServer/images/logo.png",
+    "productType": "app",
+    "ratingsCount": "100",
+    "app_identity": {
+        "publisher": "ReWindows",
+        "description": "ReWindows Store latest version.",
+        "displayname": "ReWindows Store"
+    },
+    "displayname": "ReWindows Store",
+    "downloadUri": "https://bunny916.github.io/Re8StoreClassicServer/appxs/ReWindowsStore.appx",
+    "description": "ReWindows Store latest version.",
+    "copyright": "© 2026 ReWindows",
+    "ageRating": "Everyone",
+    "pageimg1": "https://bunny916.github.io/Re8StoreClassicServer/images/logo.png",
+    "publisher": "ReWindows",
+    "mainStars": "5",
+    "deployment": {
+        "filesize": "2.0 MB",
+        "imgUrl": "https://bunny916.github.io/Re8StoreClassicServer/images/logo.png",
+        "downloadUri": "https://bunny916.github.io/Re8StoreClassicServer/appxs/ReWindowsStore.appx"
+    }
 }
-
-
