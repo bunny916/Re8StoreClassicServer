@@ -526,6 +526,7 @@
                                                                                                                         "uid":  "RW_ERS_RED",
                                                                                                                         "label":  "ers_red"
                                                                                                                     },
+{"uid": "RW_ERS_BLUE", "label": "ers_blue"},
                                                                                                                     {
                                                                                                                         "uid":  "RW_ERS_XMAS",
                                                                                                                         "label":  "ers_xmas"
@@ -538,10 +539,7 @@
                                                                                                                         "uid":  "RW_GRAVITYSTORE",
                                                                                                                         "label":  "gravitystore"
                                                                                                                     },
-                                                                                                                    {
-                                                                                                                        "uid":  "RW_EXPLORER8STORE",
-                                                                                                                        "label":  "explorer8store"
-                                                                                                                    },
+                                                                                                                    
                                                                                                                     {
                                                                                                                         "uid":  "RW_RW_XMAS",
                                                                                                                         "label":  "rw_xmas"

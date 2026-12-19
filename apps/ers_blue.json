@@ -1,0 +1,26 @@
+{
+    "size": "4.28 MB",
+    "ratingNumber": "5.0",
+    "category": "Store Revival",
+    "imgUrl": "https://bunny916.github.io/Re8StoreClassicServer/assets/icons/ers_red.png",
+    "productType": "app",
+    "ratingsCount": "100",
+    "app_identity": {
+        "publisher": "Ibrahim",
+        "description": "ExplorerReStore Blue Edition by Ibrahim.",
+        "displayname": "ExplorerReStore Blue Edition"
+    },
+    "displayname": "ExplorerReStore Blue Edition",
+    "downloadUri": "https://bunny916.github.io/Re8StoreClassicServer/appxs/ExplorerReStoreBlueEdition.appx",
+    "description": "ExplorerReStore Blue Edition by Ibrahim.",
+    "copyright": "© 2026 Ibrahim",
+    "ageRating": "Everyone",
+    "pageimg1": "https://bunny916.github.io/Re8StoreClassicServer/assets/icons/ers_red.png",
+    "publisher": "Ibrahim",
+    "mainStars": "5",
+    "deployment": {
+        "filesize": "4.28 MB",
+        "imgUrl": "https://bunny916.github.io/Re8StoreClassicServer/assets/icons/ers_red.png",
+        "downloadUri": "https://bunny916.github.io/Re8StoreClassicServer/appxs/ExplorerReStoreBlueEdition.appx"
+    }
+}
