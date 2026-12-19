@@ -1,8 +1,8 @@
 {
-    "size": "2.0 MB",
+    "size": "1.01 MB",
     "ratingNumber": "5.0",
     "category": "Store Revival",
-    "imgUrl": "https://bunny916.github.io/Re8StoreClassicServer/images/logo.png",
+    "imgUrl": "https://bunny916.github.io/Re8StoreClassicServer/assets/icons/neonstore.png",
     "productType": "app",
     "ratingsCount": "100",
     "app_identity": {
@@ -15,12 +15,12 @@
     "description": "Neon Store for Windows 8/8.1.",
     "copyright": "© 2026 NeonStore",
     "ageRating": "Everyone",
-    "pageimg1": "https://bunny916.github.io/Re8StoreClassicServer/images/logo.png",
+    "pageimg1": "https://bunny916.github.io/Re8StoreClassicServer/assets/icons/neonstore.png",
     "publisher": "NeonStore",
     "mainStars": "5",
     "deployment": {
-        "filesize": "2.0 MB",
-        "imgUrl": "https://bunny916.github.io/Re8StoreClassicServer/images/logo.png",
+        "filesize": "1.01 MB",
+        "imgUrl": "https://bunny916.github.io/Re8StoreClassicServer/assets/icons/neonstore.png",
         "downloadUri": "https://bunny916.github.io/Re8StoreClassicServer/appxs/NeonStore.appx"
     }
 }
