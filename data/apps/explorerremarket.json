@@ -1,0 +1,26 @@
+{
+    "size": "4.01 MB",
+    "ratingNumber": "5.0",
+    "category": "Store Revival",
+    "imgUrl": "https://bunny916.github.io/Re8StoreClassicServer/images/logo.png",
+    "productType": "app",
+    "ratingsCount": "100",
+    "app_identity": {
+        "publisher": "Ibrahim & ReOp3n",
+        "description": "ExplorerReMarket — Collaboration between WS-Rework and ExplorerReStore.",
+        "displayname": "ExplorerReMarket"
+    },
+    "displayname": "ExplorerReMarket",
+    "downloadUri": "https://bunny916.github.io/Re8StoreClassicServer/appxs/ExplorerReMarket_6.3.0.0.appx",
+    "description": "ExplorerReMarket — Collaboration between WS-Rework and ExplorerReStore.",
+    "copyright": "© 2026 Ibrahim & ReOp3n",
+    "ageRating": "Everyone",
+    "pageimg1": "https://bunny916.github.io/Re8StoreClassicServer/images/logo.png",
+    "publisher": "Ibrahim & ReOp3n",
+    "mainStars": "5",
+    "deployment": {
+        "filesize": "4.01 MB",
+        "imgUrl": "https://bunny916.github.io/Re8StoreClassicServer/images/logo.png",
+        "downloadUri": "https://bunny916.github.io/Re8StoreClassicServer/appxs/ExplorerReMarket_6.3.0.0.appx"
+    }
+}

@@ -527,6 +527,7 @@
                                                                                                                         "label":  "ers_red"
                                                                                                                     },
 {"uid": "RW_ERS_BLUE", "label": "ers_blue"},
+{"uid": "RW_EXPLORERREMARKET", "label": "explorerremarket"},
 {"uid": "RW_CUBESTORE", "label": "cubestore"},
 {"uid": "RW_NEONSTORE", "label": "neonstore"},
 {"uid": "RW_REWINDOWSSTORE", "label": "rewindowsstore"},
